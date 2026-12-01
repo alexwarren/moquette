@@ -2,5 +2,9 @@
   "$schema": "https://squiffystory.com/schema/squiffy.json",
   "version": 1,
   "id": "cebc95f7-171a-4fba-9394-29aaeb82adf4",
+  "description": "Tuesday morning. London Underground. Hangover. Journey begins.",
+  "author": "Alex Warren",
+  "cover": "intro.jpg",
+  "language": "en-GB",
   "main": "moquette.squiffy"
 }
